@@ -1,0 +1,128 @@
+/* =========================
+   LOGIN PAGE - SIDE IMAGE
+========================= */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* =========================
+   PAGE LAYOUT
+========================= */
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  background: linear-gradient(to right, #fff5f8 50%, transparent 50%);
+}
+
+/* =========================
+   RIGHT IMAGE SIDE
+========================= */
+.auth-page::after {
+  content: "";
+  width: 50%;
+  background: url("../img/login-side.jpg") no-repeat center center/cover;
+}
+
+/* =========================
+   FORM AREA
+========================= */
+.auth-box {
+  width: 50%;
+  max-width: 420px;
+  margin: auto;
+  background: rgba(255,255,255,0.8);
+  backdrop-filter: blur(12px);
+  padding: 40px;
+  border-radius: 22px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+/* =========================
+   TITLE
+========================= */
+.auth-box h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #f97316;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+/* =========================
+   INPUT
+========================= */
+.auth-input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid #d1d5db;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.auth-input:focus {
+  outline: none;
+  border-color: #f97316;
+  box-shadow: 0 0 0 3px rgba(249,115,22,0.25);
+}
+
+/* =========================
+   BUTTON
+========================= */
+.auth-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #f97316, #ea580c);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.auth-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(249,115,22,0.4);
+}
+
+/* =========================
+   LINK
+========================= */
+.auth-link {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.auth-link a {
+  color: #f97316;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.auth-link a:hover {
+  text-decoration: underline;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+  .auth-page {
+    flex-direction: column;
+  }
+
+  .auth-page::after {
+    display: none;
+  }
+
+  .auth-box {
+    width: 90%;
+  }
+}
